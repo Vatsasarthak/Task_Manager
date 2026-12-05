@@ -128,7 +128,7 @@ If you find this project useful or interesting:
 ---
 
 <p align="center">
-  <b>Built with ❤️ by Sarthak Vatsa</b>
+  <b>Built with ❤️ by Sarthak </b>
   <br/>
   <i>Learning, Building, and Improving One Project at a Time.</i>
 </p>
